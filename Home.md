@@ -20,11 +20,13 @@ Si tenemos el siguiente codigo :
 </body>
 </html>```
 
-y el js ponemos el codigo 👍 
+y el js ponemos el codigo 👍
+
+
 ```
 function boton(){ 
     document.getElementById("demo").innerHTML = "Hello World!";
 }
 ```
 
-al precionar el boton aparecera esto :
+
